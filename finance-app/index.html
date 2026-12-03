@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный расчёт прибыли и рентабельности продаж по выручке и затратам.">
+  <meta name="theme-color" content="#f3f6fe">
+  <title>Финансовый калькулятор организации — БизнесВектор</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>БизнесВектор</strong><span class="masthead-note">Учебный инструмент</span></div>
+  </header>
+  <main class="wrap" id="main">
+    <header class="page-intro">
+      <h1>Финансовый калькулятор организации</h1>
+      <p>Введите выручку и затраты за один период, чтобы узнать прибыль и рентабельность продаж.</p>
+    </header>
+    <div class="layout">
+      <section class="panel" aria-labelledby="input-title">
+        <h2 id="input-title">Исходные данные</h2>
+        <p class="panel-note" id="money-help">Суммы в рублях. Можно использовать запятую или точку.</p>
+        <form id="calculator" novalidate>
+          <div class="fields">
+            <div class="field">
+              <label for="revenue">Выручка</label>
+              <div class="input-wrap"><input id="revenue" type="text" inputmode="decimal" autocomplete="off" placeholder="500 000" required aria-describedby="money-help revenue-error"><span aria-hidden="true">₽</span></div>
+              <small id="revenue-error" class="field-error" hidden></small>
+            </div>
+            <div class="field">
+              <label for="variable">Переменные затраты</label>
+              <div class="input-wrap"><input id="variable" type="text" inputmode="decimal" autocomplete="off" placeholder="300 000" required aria-describedby="money-help variable-error"><span aria-hidden="true">₽</span></div>
+              <small id="variable-error" class="field-error" hidden></small>
+            </div>
+            <div class="field">
+              <label for="fixed">Постоянные затраты</label>
+              <div class="input-wrap"><input id="fixed" type="text" inputmode="decimal" autocomplete="off" placeholder="120 000" required aria-describedby="money-help fixed-error"><span aria-hidden="true">₽</span></div>
+              <small id="fixed-error" class="field-error" hidden></small>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="primary" disabled>Рассчитать</button>
+            <button type="reset" disabled>Сбросить</button>
+          </div>
+          <button type="button" class="example" id="example" disabled>Подставить учебный пример</button>
+          <noscript><p>Для расчёта включите JavaScript в браузере.</p></noscript>
+        </form>
+      </section>
+      <section class="panel results" aria-labelledby="result-title">
+        <h2 id="result-title">Результаты</h2>
+        <div id="readout" aria-live="polite" aria-atomic="true">
+          <dl class="metrics">
+            <div><dt>Прибыль</dt><dd id="profit">—</dd></div>
+            <div><dt>Рентабельность продаж</dt><dd id="margin">—</dd></div>
+          </dl>
+          <p id="loss" class="loss" hidden>Убыток</p>
+        </div>
+        <figure class="chart">
+          <figcaption>Выручка и суммарные затраты</figcaption>
+          <div class="chart-row"><span>Выручка</span><strong id="revenue-total">—</strong><span class="track" aria-hidden="true"><span id="revenue-bar"></span></span></div>
+          <div class="chart-row"><span>Суммарные затраты</span><strong id="cost-total">—</strong><span class="track" aria-hidden="true"><span id="cost-bar"></span></span></div>
+        </figure>
+        <p class="panel-note">Рентабельность продаж показывает долю прибыли в выручке. При нулевой выручке рентабельность не определяется.</p>
+      </section>
+    </div>
+    <details class="formula">
+      <summary>Формулы расчёта</summary>
+      <p>Прибыль = выручка − переменные затраты − постоянные затраты.</p>
+      <p>Рентабельность продаж = прибыль ÷ выручка × 100% при выручке больше нуля.</p>
+    </details>
+  </main>
+  <footer class="wrap">Учебный проект по финансовой аналитике</footer>
+</body>
+</html>
