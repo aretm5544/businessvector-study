@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Попробуйте сформулировать аналитическую задачу в демонстрационной форме.">
+  <meta name="theme-color" content="#f5f8fe">
+  <title>Контакты — БизнесВектор</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>БизнесВектор</a>
+      <nav class="menu" aria-label="Основное меню"><a href="index.html">Главная</a> <a href="services.html">Услуги</a> <a href="cases.html">Кейсы</a> <a href="about.html">О компании</a> <a href="faq.html">FAQ</a> <a href="contacts.html" aria-current="page">Контакты</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head"><div class="wrap">
+      <h1>Контакты</h1><p class="intro">Попробуйте сформулировать аналитическую задачу в демонстрационной форме.</p>
+    </div></section>    <section class="section contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-grid">
+        <div><h2 id="contacts-title">Обсудить задачу</h2><p>Выберите тему и опишите вопрос, который хотели бы разобрать. Для примера используйте вымышленные данные.</p><p class="note" id="demo-note">Демонстрационная форма — данные не отправляются.</p></div>
+        <form class="form" id="demo-form" aria-describedby="demo-note">
+          <label for="contact-name">Имя</label>
+          <input id="contact-name" placeholder="Например, Анна" autocomplete="off" required maxlength="80">
+          <label for="contact-topic">Тема</label>
+          <select id="contact-topic" required><option value="">Выберите тему</option><option>Финансовый анализ</option><option>Бюджетирование</option><option>Показатели и KPI</option><option>Анализ продаж</option></select>
+          <label for="contact-message">Задача</label>
+          <textarea id="contact-message" rows="3" placeholder="Например, оценить прибыль за месяц" required maxlength="1000"></textarea>
+          <button class="button" type="submit" disabled>Проверить форму</button>
+          <p class="form-status" role="status"></p>
+          <noscript><p>Для проверки формы включите JavaScript.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>БизнесВектор</a>
+      <p>Учебный проект по финансовой аналитике</p>
+    </div>
+  </footer>
+</body>
+</html>
