@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный калькулятор УСН, НПД, НДС и взносов ИП за 2026 год.">
+  <title>Калькулятор налогов — Налогофф</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="finance-app/styles.css">
+  <link rel="stylesheet" href="tax.css">
+  <script src="tax.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead"><div class="wrap"><a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Налогофф</a><a class="masthead-note" href="finance-app/index.html">Калькулятор прибыли</a></div></header>
+  <main class="wrap" id="main">
+    <header class="page-intro"><p class="eyebrow">Россия · 2026 год</p><h1>Калькулятор налогов</h1><p>Выберите расчёт, введите суммы и посмотрите, из чего складывается результат.</p></header>
+    <div class="layout">
+      <section class="panel" aria-labelledby="input-title">
+        <h2 id="input-title">Исходные данные</h2>
+        <form id="tax-form" novalidate>
+          <div class="fields">
+            <label for="mode">Что рассчитать</label>
+            <select id="mode">
+              <option value="usn">УСН — сравнить два объекта</option>
+              <option value="npd">НПД — налог самозанятого</option>
+              <option value="vat">НДС — начислить или выделить</option>
+              <option value="ip">Страховые взносы ИП за себя</option>
+            </select>
+            <p class="panel-note" id="mode-note"></p>
+            <div class="fields" id="scenario-fields"></div>
+          </div>
+          <p class="field-error" id="tax-error" role="alert" hidden></p>
+          <div class="actions"><button type="submit" class="primary">Рассчитать</button><button type="button" id="reset">Сбросить</button></div>
+          <button type="button" class="example" id="example">Подставить учебный пример</button>
+        </form>
+        <noscript><p>Для расчёта включите JavaScript.</p></noscript>
+      </section>
+      <section class="panel results" aria-labelledby="result-title">
+        <h2 id="result-title">Результат</h2>
+        <p class="panel-note" id="result-empty">Заполните исходные данные или выберите учебный пример.</p>
+        <div id="result" aria-live="polite" hidden>
+          <dl id="result-lines"></dl><p class="panel-note" id="result-note"></p>
+          <div class="actions"><button type="button" id="export">Скачать CSV</button></div>
+        </div>
+      </section>
+    </div>
+    <details class="formula"><summary>Границы расчёта и источники ФНС</summary>
+      <p>Оценка для учебных сценариев 2026 года. Проверьте право на режим, состав налоговой базы и региональную ставку перед использованием в отчётности. Суммы показаны до копеек. Начисления и итог декларации могут отличаться из-за округления, авансов и отдельных оснований для вычетов.</p>
+      <ul>
+        <li><a href="https://www.nalog.gov.ru/rn77/taxation/taxes/usn/">УСН и региональные ставки</a></li>
+        <li><a href="https://npd.nalog.ru/">НПД, ограничения и бонус</a></li>
+        <li><a href="https://www.nalog.gov.ru/rn77/taxation/taxes/nds/">Ставки и расчёт НДС</a></li>
+        <li><a href="https://www.nalog.gov.ru/rn91/ifns/ifns7/info/16594708/">Взносы ИП за 2026 год</a></li>
+      </ul>
+    </details>
+  </main>
+  <footer class="wrap">Налогофф · Учебный проект по финансовой аналитике</footer>
+</body>
+</html>

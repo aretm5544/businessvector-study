@@ -1,0 +1,13 @@
+.brand { display: inline-flex; align-items: center; gap: .65rem; color: #fff; font-weight: 750; text-decoration: none; }
+.page-intro h1 { max-width: none; }
+.page-intro .eyebrow { color: #00645c; font-weight: 700; margin: 0 0 .65rem; }
+.fields { gap: .5rem; }
+#scenario-fields { margin-top: .2rem; gap: .85rem; }
+.field label { margin-bottom: .28rem; }
+select { width: 100%; color: #102e2a; background: #f9fdfa; font: inherit; border: 1px solid #91b4ab; border-radius: .55rem; padding: .65rem; }
+.results { border-top-color: #178d7d; }
+#result-lines { margin-top: 1rem; }
+#result-lines div { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); align-items: baseline; gap: .7rem; border-bottom: 1px solid #cfe5df; padding: .72rem 0; }
+#result-lines dd { text-align: right; overflow-wrap: anywhere; font-weight: 700; }
+#result-lines .key { color: #004d46; font-size: 1.12rem; }
+.formula a { color: #004d46; }
